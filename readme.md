@@ -1,6 +1,8 @@
 1. npm install
-2. node server.js
- 
+2. MongoDB indítása
+3. node server.js
+
+
 Az alkalmazás alapértelmezett címe:
 
 `http://localhost:3000`
@@ -44,5 +46,5 @@ Engedélyezett státuszok:
 - Completed
 - Abandoned
 
-3. Tesztelés:
+4. Tesztelés:
 - Az API végpontok tesztelése Postman segítségével történik.
